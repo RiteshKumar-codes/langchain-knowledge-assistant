@@ -62,3 +62,24 @@ Input -> ChatPromptTemplate -> Gemini
 - Handle parsing failures.
 - Check required keys and value types.
 - Consider schema validation for stricter requirements.
+
+
+## Day 6 — Pydantic Structured Output
+
+### Schema
+- ProjectIdea defines one project.
+- ProjectIdeas contains a list of project ideas.
+- Pydantic validates field types and constraints.
+
+### Request flow
+User question
+-> Gemini chat model with structured output
+-> Pydantic schema validation
+-> Structured ProjectIdeas instance
+-> Application logic
+
+### Reliability
+- Handle API and validation errors.
+- Validate business rules as well as field types.
+- Do not assume valid structure means factual accuracy.
+- Keep API keys out of source control.
